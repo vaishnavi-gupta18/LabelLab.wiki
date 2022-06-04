@@ -1,6 +1,6 @@
 ## Requirements
 
-* `Python3` - Make sure you have a python3 environment setup.
+* `Python3.7` - Make sure you have a python3 environment setup with version 3.7.4.
 * `Virtualenv` - Make sure you install your packages locally in a virtual environment. After adding a packing to the project, make sure to use the following command.
 
 ```
@@ -42,6 +42,20 @@ export DATABASE_URL=""
 ```
 pip install virtualenv
 virtualenv -p python3 venv
+```
+
+If you have more than one versions of python installed in your system, create virtual environment using Python3.7.4.
+
+* For Windows - 
+
+```
+py -3.7 -m venv venv
+```
+
+* For Linux/MacOS - 
+
+```
+virtualenv -p /usr/bin/python3.7 venv
 ```
 
 5. Activate the virtual environment.
